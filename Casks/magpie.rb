@@ -1,6 +1,6 @@
 cask "magpie" do
-  version "0.1.0"
-  sha256 "ef900c3ddef5d776f3fc853a367d2a2e2907441579e55d2cb945905eb46b7c41"
+  version "0.2.0"
+  sha256 "730b4e759d1a3650e853745233ee29865ff6bfec442869e3afcf965c71034266"
 
   url "https://github.com/diip3sh/homebrew-tap/releases/download/magpie-#{version}/Magpie-#{version}.zip"
   name "Magpie"
