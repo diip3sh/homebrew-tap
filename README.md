@@ -4,6 +4,8 @@ Magpie keeps the design you like, on your own Mac. Copy a link, press ⇧⌘K, a
 pictures, videos, colours and fonts from the page, and gives it a heading and tags. Claude and other AI agents can then
 search your collection and work from your taste.
 
+Point at a picture in the library to read your note. Closing the window keeps Magpie running, so ⇧⌘K still works. ⌘Q quits.
+
 ## Install
 
 ```sh
@@ -37,7 +39,7 @@ brew update && brew upgrade --cask magpie
 brew uninstall --cask magpie
 ```
 
-Removing Magpie keeps your saves.
+An update closes Magpie. If it does not come back by itself, open it again. Updating or removing Magpie keeps your saves.
 
 ## Credits
 
