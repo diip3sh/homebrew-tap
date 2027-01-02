@@ -1,6 +1,6 @@
 cask "tasteprint" do
-  version "0.3.1"
-  sha256 "565512472a7eea1eb196b862972d74fd6a1b34087e232ef43601af78bff66b3b"
+  version "0.3.2"
+  sha256 "214df8e34cb1be5cd9f5c3d41acd9fd154423078b44e3aad3950905e6279284d"
 
   url "https://github.com/diip3sh/homebrew-tap/releases/download/tasteprint-#{version}/Tasteprint-#{version}.zip"
   name "Tasteprint"
